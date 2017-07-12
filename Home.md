@@ -24,3 +24,6 @@ content based image hashing
 All the hashes from https://sbrakl.wordpress.com/2015/02/05/love-affair-with-cbir-part-4/ (download the source and use it? See if the library function has something usable!
 https://github.com/sbrakl/ImageCompare
 https://en.wikipedia.org/wiki/List_of_CBIR_engines
+
+
+The renaming and averaging functions (Rena, Imagemagick_average and ParallelExecutionForEach) are now complete.
